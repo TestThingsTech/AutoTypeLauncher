@@ -12,9 +12,11 @@ No Python installation is required. Always start the app through `AutoTypeLaunch
 
 ## Notice
 
-AutoType Launcher is an independent, local-use utility. It is not an Oracle product and is not affiliated with, sponsored by, endorsed by, or supported by Oracle or its affiliates.
+> **Independent project.** This project is published by **TestThingsTech**. It is not an Oracle product and is not affiliated with, endorsed by, or supported by Oracle. It is provided as-is without warranty.
 
-The software is provided as-is, without warranties. You are responsible for reviewing all text, verifying the active target window, and understanding the effect of sending it. Use at your own risk.
+AutoType Launcher is a local-use utility.
+
+You are responsible for reviewing all text, verifying the active target window, and understanding the effect of sending it. Use at your own risk.
 
 The typing app runs locally and does not send the text you enter to a remote service. The launcher contacts GitHub Releases only to check for and download application updates.
 
