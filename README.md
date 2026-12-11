@@ -20,6 +20,3 @@ You are responsible for reviewing all text, verifying the active target window, 
 
 The typing app runs locally and does not send the text you enter to a remote service. The launcher contacts GitHub Releases only to check for and download application updates.
 
-## Support
-
-This is a community utility. It is not an Oracle-supported tool.
